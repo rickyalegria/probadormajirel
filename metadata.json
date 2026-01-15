@@ -1,0 +1,7 @@
+{
+  "name": "Aracelli Gomez - Probador de Color",
+  "description": "Simulador virtual de color de cabello para el salón Aracelli Gomez utilizando la gama Majirel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
